@@ -1,0 +1,4 @@
+experiment,feature_count,features,best_validation_loss,best_validation_rmse,best_epoch
+C_single_distance,5,"dist_min, h, year, month, day",23.430377960205078,4.840493565764247,46
+A_all_features,7,"dist, dist_min, dist_max, h, year, month, day",23.514217376708984,4.849146046131111,26
+B_remove_dist_max,6,"dist, dist_min, h, year, month, day",23.54734992980957,4.852561172186248,42

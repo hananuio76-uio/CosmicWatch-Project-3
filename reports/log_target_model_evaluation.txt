@@ -1,0 +1,20 @@
+
+COSMICWATCH LOG-TARGET MODEL EVALUATION
+
+Run ID: ff929062d21844518b65df8f557859b8
+
+Features:
+dist, dist_min, dist_max, h, year, month, day
+
+Target transformation:
+log1p(v_rel)
+
+Inverse transformation:
+expm1(prediction)
+
+Test Samples: 520
+
+MAE:  3.445726
+MSE:  22.313299
+RMSE: 4.723696
+R2:   0.139574

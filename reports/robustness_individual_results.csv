@@ -1,0 +1,11 @@
+configuration,seed,validation_rmse,best_epoch
+A_all_features,42,4.857642004051578,90
+A_all_features,123,4.833768397831325,34
+A_all_features,2024,4.819875053049099,53
+A_all_features,7,4.850353738981347,22
+A_all_features,99,4.8378620898741955,47
+D_reduced_features,42,4.805430221811,50
+D_reduced_features,123,4.798278411380844,47
+D_reduced_features,2024,4.798793466093268,44
+D_reduced_features,7,4.810047211978374,35
+D_reduced_features,99,4.827649445002207,79

@@ -1,0 +1,10 @@
+COSMICWATCH - PYTORCH EVALUATION REPORT
+=============================================
+
+MLflow Run ID: 33676e6c83e54c54a5c83058462b6e52
+Test Records: 520
+
+test_mae: 3.505536
+test_mse: 21.872513
+test_rmse: 4.676806
+test_r2: 0.156571

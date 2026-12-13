@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme {
+  /* CosmicWatch Deep Learning Observatory design tokens */
+  --color-abyss: #070b14;
+  --color-void: #0a0f1d;
+  --color-panel: #0d1526;
+  --color-panel-2: #101a2e;
+  --color-line: #1c2a44;
+  --color-ink: #e6edf7;
+  --color-ink-dim: #94a6c4;
+  --color-ink-faint: #5c6f93;
+  --color-electric: #3b82f6;
+  --color-cyan-neon: #22d3ee;
+  --color-violet-soft: #8b5cf6;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background:
+    radial-gradient(1100px 500px at 85% -10%, rgba(59, 130, 246, 0.09), transparent 60%),
+    radial-gradient(900px 480px at -10% 20%, rgba(139, 92, 246, 0.07), transparent 55%),
+    #070b14;
+  color: var(--color-ink);
+  min-height: 100vh;
+}
+
+::selection {
+  background: rgba(34, 211, 238, 0.25);
+}
+
+/* thin, dark scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #1c2a44 transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: #1c2a44;
+  border-radius: 8px;
+}
+
+/* panel surfaces */
+.panel {
+  background: linear-gradient(180deg, rgba(16, 26, 46, 0.85), rgba(13, 21, 38, 0.92));
+  border: 1px solid rgba(28, 42, 68, 0.8);
+  border-radius: 1rem;
+  box-shadow: 0 1px 0 rgba(148, 179, 233, 0.04) inset, 0 10px 30px rgba(2, 6, 14, 0.35);
+}
+.panel-hover {
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+.panel-hover:hover {
+  border-color: rgba(59, 130, 246, 0.45);
+  transform: translateY(-2px);
+}
+
+.accent-ring {
+  box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.35), 0 0 24px rgba(59, 130, 246, 0.12);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* subtle entrance */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.rise {
+  animation: rise 0.4s ease both;
+}
+
+@keyframes pulse-dot {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+.pulse-dot {
+  animation: pulse-dot 2s ease infinite;
+}

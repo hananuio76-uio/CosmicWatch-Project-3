@@ -1,0 +1,28 @@
+{
+    "model_name": "CosmicWatch Final PyTorch Regressor",
+    "architecture": [
+        128,
+        64
+    ],
+    "input_features": [
+        "dist",
+        "dist_min",
+        "dist_max",
+        "h",
+        "year",
+        "month",
+        "day"
+    ],
+    "target": "v_rel",
+    "dropout_rate": 0.1,
+    "weight_decay": 0.0,
+    "best_epoch": 61,
+    "random_state": 42,
+    "prediction_units": "source dataset v_rel units",
+    "test_metrics": {
+        "MAE": 3.4639055728912354,
+        "MSE": 21.382417678833008,
+        "RMSE": 4.624112636910244,
+        "R2": 0.1754699945449829
+    }
+}

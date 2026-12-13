@@ -1,0 +1,11 @@
+experiment,seed,feature_count,best_validation_rmse,best_epoch
+A_all_features,42,7,4.849146046131111,26
+A_all_features,123,7,4.596292635440066,46
+A_all_features,2024,7,4.683403157610793,66
+A_all_features,7,7,4.440686867999042,66
+A_all_features,99,7,4.589498407885804,95
+C_single_distance,42,5,4.840493565764247,46
+C_single_distance,123,5,4.589797830554872,44
+C_single_distance,2024,5,4.688422964147653,98
+C_single_distance,7,5,4.446998852890275,96
+C_single_distance,99,5,4.5939426511474055,83

@@ -1,0 +1,14 @@
+
+COSMICWATCH REDUCED MODEL EVALUATION
+
+Run ID: e5c1e6c218f0493ea391662628b15bd8
+
+Features:
+h, dist_min, day, month
+
+Test Samples: 520
+
+MAE:  3.496691
+MSE:  21.655886
+RMSE: 4.653588
+R2:   0.164925
