@@ -1,11 +1,10 @@
+--index-url https://download.pytorch.org/whl/cpu
+--extra-index-url https://pypi.org/simple
 
---index-url https://pypi.org/simple
---extra-index-url https://download.pytorch.org/whl/cpu
-
-fastapi==0.167.0
-pydantic==2.14.4
-numpy==2.5.5
-pandas==3.1.2
-scikit-learn==1.10.0
-joblib==1.6.0
-torch==2.15.0+cpu
+fastapi>=0.115.0
+pydantic>=2.9.0
+numpy>=2.0.0
+pandas>=2.2.0
+scikit-learn>=1.5.0
+joblib>=1.4.0
+torch>=2.5.0
