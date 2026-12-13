@@ -1,0 +1,11 @@
+frontend/
+data/
+reports/
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+requirements-dev.txt
+check_mlflow_history.py
+SETUP.md
