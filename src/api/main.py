@@ -1,13 +1,12 @@
-
 from pathlib import Path
 import json
 
 from fastapi import FastAPI, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, ConfigDict, Field
 
 from src.inference.predict import AsteroidPredictor
 from src.inference.batch_predict import BatchAsteroidPredictor
-from fastapi.middleware.cors import CORSMiddleware
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
@@ -33,6 +32,7 @@ app.add_middleware(
         "http://localhost:3000",
         "http://127.0.0.1:3000",
     ],
+    allow_origin_regex=r"https://.*\.vercel\.app",
     allow_credentials=False,
     allow_methods=["GET", "POST", "OPTIONS"],
     allow_headers=["Content-Type", "Authorization"],
