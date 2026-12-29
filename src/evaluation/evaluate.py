@@ -24,7 +24,8 @@ REPORT_PATH = PROJECT_ROOT / "reports" / "evaluation_report.txt"
 
 def evaluate_model():
     """Evaluate the latest MLflow model on the untouched test set."""
-
+    
+    # Connect to MLflow and finds latest training run
     setup_mlflow()
 
     # Retrieve the latest completed training run
@@ -58,7 +59,7 @@ def evaluate_model():
         dtype=torch.float32,
     )
 
-    # Generate predictions
+    # Predict velocity for test data in the evaluation mode
     model.eval()
 
     with torch.no_grad():
