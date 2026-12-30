@@ -458,6 +458,12 @@ The objective is to demonstrate how a machine learning model can become part of 
 
 ---
 
+## 16. Local Linux Notes
+
+For verified Linux setup, run, and test commands, see [docs/LOCAL_SETUP_LINUX.md](docs/LOCAL_SETUP_LINUX.md).
+
+---
+
 **CosmicWatch — Deep Learning Observatory**
 
 *From asteroid data to predictive intelligence.*
